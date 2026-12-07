@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 170" width="170" height="170" role="img" aria-label="Alublack">
+  <g fill="none" stroke="#808080" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Marco (borde de 10px, radio 20px como en style.css) -->
+    <rect x="5" y="5" width="160" height="160" rx="15" stroke-width="10"/>
+    <!-- "A" -->
+    <g transform="translate(-8.5 3)">
+    <path d="M42 128 L72 48 Q78 34 84 48 L114 128" stroke-width="11"/>
+    <path d="M54 102 H102" stroke-width="10"/>
+    <!-- "l" -->
+    <path d="M132 36 V114 Q132 128 145 128" stroke-width="11"/>
+    </g>
+  </g>
+</svg>
