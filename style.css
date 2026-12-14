@@ -267,3 +267,17 @@ details p { color: var(--muted); margin: 12px 0 0; }
     .cards, .gallery, .steps { grid-template-columns: 1fr; }
     .hero-cta .btn { width: 100%; }
 }
+
+/* Páginas de servicio */
+.migas { color: var(--muted); font-size: .9rem; margin-bottom: 1em; }
+.migas a { color: var(--metal); text-decoration: none; }
+.migas a:hover { color: var(--text); }
+.card-link { display: block; text-decoration: none; }
+.card-link p { color: var(--metal); }
+.card-more { display: inline-block; margin-top: 12px; color: var(--metal); text-decoration: none; font-weight: 500; }
+.card-more:hover { color: var(--text); }
+.cards-3 { grid-template-columns: repeat(3, 1fr); }
+.otros-titulo { margin-top: 48px; }
+.otros { grid-template-columns: repeat(2, 1fr); margin-top: 16px; }
+@media (max-width: 900px) { .cards-3 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .otros, .cards-3 { grid-template-columns: 1fr; } }
