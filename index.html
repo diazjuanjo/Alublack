@@ -21,7 +21,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Jura:wght@500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 
-    <!-- Datos para Google (negocio local). Si tenés dirección del taller, agregala en "address". -->
+    <!-- Datos para Google (negocio local). La dirección tiene que coincidir con la de Google Maps. -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -35,10 +35,18 @@
         "knowsAbout": ["Carpintería de aluminio", "Ventanas de aluminio", "Puertas de aluminio", "Cerramientos de aluminio", "DVH (doble vidrio hermético)"],
         "address": {
             "@type": "PostalAddress",
+            "streetAddress": "Manuel Alberti 362",
+            "postalCode": "T4000JYG",
             "addressLocality": "San Miguel de Tucumán",
             "addressRegion": "Tucumán",
             "addressCountry": "AR"
-        }
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": -26.8211417,
+            "longitude": -65.2267391
+        },
+        "hasMap": "https://maps.google.com/?cid=3525857272027804649"
     }
     </script>
     <!-- Preguntas frecuentes para Google y las IA. Si cambiás las preguntas de la página, cambialas también acá. -->
@@ -296,6 +304,7 @@
             <span>Alublack</span>
         </div>
         <p>Carpintería de aluminio · Ventanas y puertas de aluminio · San Miguel de Tucumán</p>
+        <p><a href="https://maps.google.com/?cid=3525857272027804649" target="_blank" rel="noopener">Manuel Alberti 362, San Miguel de Tucumán</a></p>
         <p>
             <a href="https://wa.me/5493814587928" data-wa>WhatsApp 381 458-7928</a>
         </p>
